@@ -1,6 +1,6 @@
 ## Minimundo-SistemaRH-Qrys
 
-# Querys - Sistema de Departamento Pessoal (RH)
+# Sistema de Departamento Pessoal (RH)
 
 1. Rodar -> qry_Tabelas, para criação das Tabelas.
 2. Rodar -> qry_Inserts, para inserção das informações.
